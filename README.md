@@ -1,16 +1,20 @@
-## Hi there 👋
+### Olá, eu sou o Guilherme
 
-<!--
-**guilherme-rds-san/guilherme-rds-san** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor full-stack com base em infraestrutura e redes. Desenvolvo sites, sistemas web e a infraestrutura que os mantém no ar.
 
-Here are some ideas to get you started:
+- Hoje desenvolvo e mantenho em produção sistemas internos de um provedor de internet por fibra óptica: documentação de rede, aplicativo de campo, painéis com API e integrações com ERP.
+- Pela **TechGRB**, crio e hospedo sites e sistemas para pequenos negócios.
+- Estudo Tecnologia em Sistemas para Internet no Instituto Federal Goiano.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tecnologias que uso no dia a dia**
+
+| Área | |
+|---|---|
+| Front-end | React, TypeScript, Vite, Astro, htmx |
+| Back-end | Node.js, Express, Python, Django, APIs REST |
+| Dados | PostgreSQL, MySQL, MongoDB |
+| Testes | Playwright, Vitest |
+| Infraestrutura | Linux, Docker, Nginx, Proxmox, Cloudflare, Oracle Cloud |
+| Redes | MikroTik (MTCNA, MTCRE, MTCINE), OSPF, BGP, MPLS |
+
+**Contato:** [LinkedIn](https://www.linkedin.com/in/guilherme-ribeiro-santos221)
